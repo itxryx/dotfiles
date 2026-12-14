@@ -1,0 +1,13 @@
+model = "gpt-6.3-astra"
+model_reasoning_effort = "xhigh"
+service_tier = "fast"
+[tui]
+screen_reader_detection_done = true
+theme = "dracula"
+animations = true
+show_tooltips = false
+status_line_use_colors = true
+status_line = ["model-with-reasoning", "context-used", "five-hour-limit", "weekly-limit", "codex-version"]
+notifications = false
+[tui.effects]
+starfield = true
