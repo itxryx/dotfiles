@@ -4,6 +4,8 @@ brew "awscli"
 brew "bat"
 # Manage your dotfiles across multiple diverse machines, securely
 brew "chezmoi"
+# Your feedback loop with the agent: review plans and code locally
+brew "crit"
 # Get a file from an HTTP, HTTPS or FTP server
 brew "curl"
 # Modern, maintained replacement for ls
@@ -68,7 +70,9 @@ cask "craft"
 cask "datagrip"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
+# Japanese Hack variant with Nerd Fonts icons
 cask "font-hackgen-nerd"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -88,6 +92,8 @@ cask "obsidian"
 cask "ollama-app"
 # Window snapping tool
 cask "rectangle-pro"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Team communication and collaboration software
 cask "slack"
 # System monitor for the menu bar
